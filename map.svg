@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="164" viewBox="0 0 600 164" role="img"><title>CIVILIAN • Local alerts on a neighbourhood map</title>
+<rect width="600" height="164" fill="#101528"/>
+<defs><pattern id="roads" width="154" height="98" patternTransform="rotate(-25)" patternUnits="userSpaceOnUse"><path d="M0 0H154V98H0ZM76 0V98M0 49H76" fill="none" stroke="#424d95" stroke-width="3"/></pattern></defs>
+<rect width="600" height="164" fill="url(#roads)"/><path d="M-10 30C151 220 224 36 370 110S540 80 620 34" fill="none" stroke="#606aff" stroke-width="21"/>
+<g stroke="#daff6b" fill="#daff6b" fill-opacity=".07"><circle cx="300" cy="88" r="105" stroke-opacity=".4"/><circle cx="300" cy="88" r="70"/></g><ellipse cx="300" cy="128" rx="24" ry="6" fill="#101528"/><path d="M300 128 Q257 89 257 65 A43 43 0 1 1 343 65 Q343 89 300 128" fill="#ff9360" stroke="#101528" stroke-width="4"/><circle cx="300" cy="65" r="17" fill="#101528"/><g fill="#daff6b" stroke="#101528" stroke-width="4"><circle cx="156" cy="64" r="10"/><circle cx="443" cy="106" r="10"/></g></svg>

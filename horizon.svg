@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title">
+<title id="title">Mirco Morrone • Software Engineer and Founder • London, UK</title>
+<defs>
+<clipPath id="frame"><rect width="1200" height="350" rx="24"/></clipPath>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8494dc" opacity=".35"/></pattern>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffcc70"/><stop offset="1" stop-color="#ff5056"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#101528" stop-opacity="0"/><stop offset=".32" stop-color="#515bff"/><stop offset=".72" stop-color="#8bbcff"/><stop offset="1" stop-color="#565aff"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="350" fill="#101528"/>
+<rect x="625" width="575" height="350" fill="url(#grid)"/>
+<circle cx="979" cy="163" r="119" fill="url(#sun)"/>
+<circle cx="979" cy="163" r="137" stroke="#ff9271" stroke-opacity=".48" fill="none"/>
+<path d="M455 334 C650 334 688 82 796 82 S918 316 1052 169 Q1130 79 1215 104 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 339 C650 339 688 90 796 90 S918 318 1052 174 Q1130 86 1215 110 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 344 C650 344 688 98 796 98 S918 320 1052 179 Q1130 93 1215 116 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 349 C650 349 688 106 796 106 S918 322 1052 184 Q1130 100 1215 122 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 354 C650 354 688 114 796 114 S918 324 1052 189 Q1130 107 1215 128 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 359 C650 359 688 122 796 122 S918 326 1052 194 Q1130 114 1215 134 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 364 C650 364 688 130 796 130 S918 328 1052 199 Q1130 121 1215 140 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 369 C650 369 688 138 796 138 S918 330 1052 204 Q1130 128 1215 146 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 374 C650 374 688 146 796 146 S918 332 1052 209 Q1130 135 1215 152 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 379 C650 379 688 154 796 154 S918 334 1052 214 Q1130 142 1215 158 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 384 C650 384 688 162 796 162 S918 336 1052 219 Q1130 149 1215 164 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 389 C650 389 688 170 796 170 S918 338 1052 224 Q1130 156 1215 170 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 394 C650 394 688 178 796 178 S918 340 1052 229 Q1130 163 1215 176 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 399 C650 399 688 186 796 186 S918 342 1052 234 Q1130 170 1215 182 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 404 C650 404 688 194 796 194 S918 344 1052 239 Q1130 177 1215 188 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 409 C650 409 688 202 796 202 S918 346 1052 244 Q1130 184 1215 194 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 414 C650 414 688 210 796 210 S918 348 1052 249 Q1130 191 1215 200 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 419 C650 419 688 218 796 218 S918 350 1052 254 Q1130 198 1215 206 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 424 C650 424 688 226 796 226 S918 352 1052 259 Q1130 205 1215 212 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 429 C650 429 688 234 796 234 S918 354 1052 264 Q1130 212 1215 218 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 434 C650 434 688 242 796 242 S918 356 1052 269 Q1130 219 1215 224 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 439 C650 439 688 250 796 250 S918 358 1052 274 Q1130 226 1215 230 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 444 C650 444 688 258 796 258 S918 360 1052 279 Q1130 233 1215 236 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 449 C650 449 688 266 796 266 S918 362 1052 284 Q1130 240 1215 242 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 454 C650 454 688 274 796 274 S918 364 1052 289 Q1130 247 1215 248 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 459 C650 459 688 282 796 282 S918 366 1052 294 Q1130 254 1215 254 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 464 C650 464 688 290 796 290 S918 368 1052 299 Q1130 261 1215 260 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 469 C650 469 688 298 796 298 S918 370 1052 304 Q1130 268 1215 266 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 474 C650 474 688 306 796 306 S918 372 1052 309 Q1130 275 1215 272 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 479 C650 479 688 314 796 314 S918 374 1052 314 Q1130 282 1215 278 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 484 C650 484 688 322 796 322 S918 376 1052 319 Q1130 289 1215 284 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 489 C650 489 688 330 796 330 S918 378 1052 324 Q1130 296 1215 290 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 494 C650 494 688 338 796 338 S918 380 1052 329 Q1130 303 1215 296 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 499 C650 499 688 346 796 346 S918 382 1052 334 Q1130 310 1215 302 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 504 C650 504 688 354 796 354 S918 384 1052 339 Q1130 317 1215 308 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 509 C650 509 688 362 796 362 S918 386 1052 344 Q1130 324 1215 314 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<path d="M455 514 C650 514 688 370 796 370 S918 388 1052 349 Q1130 331 1215 320 V550 H455" fill="#101528" stroke="url(#ink)" stroke-width="2"/>
+<g fill="#daff6b"><circle cx="796" cy="82" r="7"/><circle cx="796" cy="82" r="16" fill="none" stroke="#daff6b"/><path d="M62 83V48h9l14 18 14-18h9v35H98V64L85 81 72 64v19z"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="128" y="74" font-size="22" letter-spacing="4" fill="#daff6b" font-weight="700">LONDON, UK</text>
+<text x="55" y="190" font-weight="700" font-size="89" letter-spacing="-4" fill="#fffaf0">Mirco Morrone</text>
+<text x="62" y="253" font-size="37" fill="#cbd5ff">Software Engineer &amp; Founder</text>
+</g></g></svg>
+
