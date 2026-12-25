@@ -1,55 +1,27 @@
-<img src="horizon.svg" width="100%" alt="Mirco Morrone — Software Engineer and Founder in London, UK" />
+<a href="https://vegalabs.co.uk/"><img src="vega.svg" width="100%" alt="Mirco Morrone • Software engineer and founder of VEGA LABS LTD"></a>
 
-I’m Mirco, founder of [VEGA LABS](https://vegalabs.co.uk/). I build mobile apps and the software that connects them to watches, TVs and live maps.
+I’m Mirco. I founded VEGA LABS LTD and built [the studio website](https://vegalabs.co.uk/) to showcase our work in AI, automation and mobile software.
 
-My background in engineering taught me to automate repetitive calculations with Python. Today I’m especially interested in what happens when someone starts a task on one device and finishes it on another.
+My work spans Flutter, native watch apps and Python backends. Here are three products I’ve taken from an idea to the App Store.
 
-## Apps I’ve shipped
+<a href="https://apps.apple.com/gb/app/hybrid4life/id6829293268"><img src="hybrid4life.svg" width="100%" alt="HYBRID4LIFE • HYROX training on your phone and watch"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="watch.svg" width="100%" alt="Workout timing on a watch" />
-
-### Hybrid4Life
-
-Where did you lose time in a HYROX session? I built a Garmin watch app and mobile companion that separate runs, stations and transitions. Athletes can send a workout to their watch and review splits and heart rate on their phone.
-
-**Flutter · Monkey C · Firebase**
+**[HYBRID4LIFE](https://apps.apple.com/gb/app/hybrid4life/id6829293268)** tracks all eight runs, stations and transitions in a HYROX simulation. I built the Garmin app in Monkey C and the mobile companion in Flutter so athletes can plan on their phone, train from their wrist and see exactly where they lost time.
 
 [App Store](https://apps.apple.com/gb/app/hybrid4life/id6829293268) · [Google Play](https://play.google.com/store/apps/details?id=com.vegalabs.hyrox_pulse)
 
-</td>
-<td width="50%" valign="top">
-<img src="map.svg" width="100%" alt="A neighbourhood alert zone on a map" />
+<a href="https://apps.apple.com/gb/app/life-in-the-uk-test-2027-video/id6833915298"><img src="life-uk.svg" width="100%" alt="Life in the UK Test 2027 Video • Documentary lessons and practice tests"></a>
 
-### CIVILIAN
+**[Life in the UK Test 2027 Video](https://apps.apple.com/gb/app/life-in-the-uk-test-2027-video/id6833915298)** turns the handbook into 60 short documentaries. I built offline playback, background audio and bilingual subtitles in 17 languages so learners can switch between watching, listening and practising on their commute.
 
-A road closure near home can matter even when you’re across town. I built a live map where neighbours share local updates and set alert zones around the places they care about.
+<a href="https://apps.apple.com/gb/app/civilian/id6757654821"><img src="civilian.svg" width="100%" alt="CIVILIAN • Live neighbourhood map and local alerts"></a>
 
-**Flutter · Mapbox · Firebase**
+**[CIVILIAN](https://civilianapp.com/)** lets neighbours share local updates on a live map. I used Flutter, Mapbox and Firebase to connect geotagged reports with personalised alert zones. People can follow what’s happening near home even when they’re away.
 
 [App Store](https://apps.apple.com/gb/app/civilian/id6757654821) · [Google Play](https://play.google.com/store/apps/details?id=com.civilianapp.civilian)
 
-</td>
-</tr>
-</table>
+## Public code
 
-## Explore the code
-
-### [EmberCast](https://github.com/mmorrone90/embercast) · Local networking
-
-Mirror a Mac or Android phone to a Fire TV over Wi-Fi. The receiver supports AirPlay for Macs and lets viewers approve new Android connections on the TV. [Build and test it](https://github.com/mmorrone90/embercast/blob/main/docs/PROCEDURES.md).
-
-### [FrontDesk OS](https://github.com/mmorrone90/Grok-Bot) · Python, FastAPI, LightGBM
-
-Four bots help a community venue handle enquiries, pricing, triage and sponsorship. Staff can pause each bot and review proposed actions in one dashboard. The pricing prototype uses synthetic booking data.
-
-### [Afterlife](https://github.com/mmorrone90/devday-london-2026) · Three.js, Supabase Realtime, OpenAI
-
-A multiplayer town built for DevDay Exchange London. Guests join from their phones and appear immediately as 3D characters while their AI portraits generate in the background.
-
----
-
-**Get in touch** · [VEGA LABS](https://vegalabs.co.uk/) · [Browse my repositories](https://github.com/mmorrone90?tab=repositories)
-
+- **[EmberCast](https://github.com/mmorrone90/embercast)** mirrors Mac and Android screens to Fire TV over local Wi-Fi. [Build and test the receiver](https://github.com/mmorrone90/embercast/blob/main/docs/PROCEDURES.md).
+- **[FrontDesk OS](https://github.com/mmorrone90/Grok-Bot)** brings four venue management bots into one FastAPI dashboard with a human approval queue and a LightGBM pricing prototype.
+- **[Afterlife](https://github.com/mmorrone90/devday-london-2026)** is a multiplayer Three.js town built for DevDay Exchange London. Players join immediately while OpenAI generates their portraits in the background.
